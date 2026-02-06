@@ -2,7 +2,7 @@ Follow the steps to run the project:
 
 ## Clone
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Bijen2004/vue-ecommerce
 cd vue-ecommerce
 ```
 
@@ -16,12 +16,5 @@ npm install
 npm run dev
 ```
 
-## Build
-```bash
-npm run build
-```
-
-## Preview
-```bash
-npm run preview
-```
+## Check
+http://localhost:5173/ or other where the port is allocated
