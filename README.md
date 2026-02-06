@@ -18,3 +18,7 @@ npm run dev
 
 ## Check
 http://localhost:5173/ or other where the port is allocated
+
+## Login credentials (Fake Store API)
+- `johnd` / `m38rmF$`
+- `mor_2314` / `83r5^_`
